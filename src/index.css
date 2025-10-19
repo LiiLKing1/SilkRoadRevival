@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom fonts */
+@font-face {
+  font-family: 'Perpetua';
+  src: url('./assets/Perpetua/Perpetua.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Perpetua';
+  src: url('./assets/Perpetua/Perpetua-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Perpetua';
+  src: url('./assets/Perpetua/Perpetua-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Use Perpetua (serif) app-wide */
+@layer base {
+  html, body, #root {
+    @apply font-serif;
+  }
+}
+
+/* Hide native scrollbars globally (we use a custom scroll indicator) */
+/* Firefox */
+* {
+  scrollbar-width: none;
+}
+/* IE/Edge */
+* {
+  -ms-overflow-style: none;
+}
+/* WebKit */
+*::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+}
